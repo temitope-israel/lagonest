@@ -138,7 +138,7 @@ const Navbar = () => {
                 "
               >
                 <Phone className="w-4 h-4" />
-                <span className="hidden lg:inline">+234 800 123 4567</span>
+                <span className="hidden lg:inline">+234 816 259 9233</span>
               </a>
 
               {/* Primary CTA */}
